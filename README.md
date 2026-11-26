@@ -14,18 +14,14 @@
 Hello! I'm Jonathan, a Software Engineer who finished his PhD Thesis in 2024. During these last years I've been always working and studying in different areas like formal methods, project management and cybersecurity. I love situations where you have to think a lot before you find the solution. I hope you enjoy my profile!
  
 <p align="right"><i>Take the world from another point of view.</i> — Richard Feynman</p>
-<!-- Charts section -->
-<!-- Cards by vn7n24fzkq - https://github.com/vn7n24fzkq/github-profile-summary-cards -->
-> 📊 Some charts generated live from my repositories.
+<!-- Stats section -->
+> 📈 Here you have some stats about my Github profile.
 >
  
-<div align="center">
-  <img alt="Contributions in the last year" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Joncarre&theme=radical" />
-  <br />
-  <img alt="Top languages by commit" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Joncarre&theme=radical" />&nbsp;
-  <img alt="Commits per hour of the day" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Joncarre&theme=radical&utcOffset=1" />
-</div>
 <br />
+<div align="center">
+  <img alt="GitHub stats" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Joncarre&theme=default&name=Jonathan%20Carrero&bg_color=fff5f8&title_color=f75c7e&text_color=6b6b80&icon_color=f7a1b5&chart_color=c9b8f5&border_color=f9dbe4" />
+</div>
 <!-- Tools section -->
 > 💻 Tools, languages, and other things that I like to work with.
 >
