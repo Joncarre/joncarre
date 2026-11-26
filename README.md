@@ -2,29 +2,30 @@
 <p align="center">
   <img src="https://raw.githubusercontent.com/Joncarre/Joncarre/main/logo/preview.png" width="200">
 </p>
-
 <p align="center">
   <!-- Typing SVG by DenverCoder1 - https://github.com/DenverCoder1/readme-typing-svg -->
   <a href="https://github.com/DenverCoder1/readme-typing-svg">
     <img src="https://readme-typing-svg.demolab.com/?lines=PhD.%20Software%20Engineer;Formal%20methods%20and%20cybersecurity;Always%20learning%20new%20things&font=Fira%20Code&center=true&width=440&height=45&color=f75c7e&vCenter=true&pause=1000&size=22" />
   </a>
 </p>
-
 ---
-
+ 
 <!-- Bio section -->
 Hello! I'm Jonathan, a Software Engineer who finished his PhD Thesis in 2024. During these last years I've been always working and studying in different areas like formal methods, project management and cybersecurity. I love situations where you have to think a lot before you find the solution. I hope you enjoy my profile!
-
+ 
 <p align="right"><i>Take the world from another point of view.</i> — Richard Feynman</p>
-
-<!-- Stats section -->
-> 📈 Here you have some stats about my Github profile.
+<!-- Charts section -->
+<!-- Cards by vn7n24fzkq - https://github.com/vn7n24fzkq/github-profile-summary-cards -->
+> 📊 Some charts generated live from my repositories.
 >
-
+ 
 <div align="center">
-  <img src="https://iili.io/fT3VYqN.png" alt="GitHub stats" width="75%"/>
+  <img alt="Contributions in the last year" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Joncarre&theme=radical" />
+  <br />
+  <img alt="Top languages by commit" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Joncarre&theme=radical" />&nbsp;
+  <img alt="Commits per hour of the day" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Joncarre&theme=radical&utcOffset=1" />
 </div>
-
+<br />
 <!-- Tools section -->
 > 💻 Tools, languages, and other things that I like to work with.
 >
@@ -48,7 +49,6 @@ Hello! I'm Jonathan, a Software Engineer who finished his PhD Thesis in 2024. Du
 <img alt="LaTeX" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/latex/latex-original.svg" />&nbsp;&nbsp;
 </div>
 <br />
-
 <!-- Social media section -->
 > 🚀 You can take a look to know more about me!
 > 
@@ -65,3 +65,4 @@ Hello! I'm Jonathan, a Software Engineer who finished his PhD Thesis in 2024. Du
 &nbsp;&nbsp;&nbsp;
   <a href="mailto:jonathan.carrero.aranda@gmail.com"><img src="https://raw.githubusercontent.com/Joncarre/Joncarre/main/logo/gmail.svg" width="32"/></a>
 </p>
+ 
